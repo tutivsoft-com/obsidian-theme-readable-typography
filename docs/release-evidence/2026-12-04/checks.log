@@ -1,0 +1,11 @@
+test_custom_accent_uses_obsidian_color_for_links_and_controls (test_theme.ThemeTest.test_custom_accent_uses_obsidian_color_for_links_and_controls) ... ok
+test_editor_focus_outline_has_padding_on_desktop_and_mobile (test_theme.ThemeTest.test_editor_focus_outline_has_padding_on_desktop_and_mobile) ... ok
+test_heading_spacing_matches_in_reading_and_editing (test_theme.ThemeTest.test_heading_spacing_matches_in_reading_and_editing) ... ok
+test_list_markers_follow_obsidian_colors_and_states (test_theme.ThemeTest.test_list_markers_follow_obsidian_colors_and_states) ... ok
+test_note_text_and_list_marker_contrast_in_both_modes (test_theme.ThemeTest.test_note_text_and_list_marker_contrast_in_both_modes) ... ok
+test_source_version_matches_manifest (test_theme.ThemeTest.test_source_version_matches_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.027s
+
+OK

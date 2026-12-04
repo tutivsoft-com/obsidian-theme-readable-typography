@@ -1,0 +1,14 @@
+{
+  "name": "Readable Typography",
+  "version": "3.6.2",
+  "repository": "tutivsoft-com/obsidian-theme-readable-typography",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "a7ca17719c19efbd8fb63092b0ccfd9d64b01166def636a205b025ab429f6efe",
+    "theme.css": "778fd50adba3b6355082c38531ddabe32cb5432f3de0167087ce2cd522621414"
+  },
+  "checked_at": "2026-12-04T17:26:37.412806+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
