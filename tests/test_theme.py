@@ -6,7 +6,8 @@ import tinycss2
 
 
 ROOT = Path(__file__).resolve().parents[1]
-STYLESHEET = (ROOT / "theme.css").read_text(encoding="utf-8")
+SOURCE_ROOT = ROOT / "next-release"
+STYLESHEET = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
 
 
 def contrast(first, second):
@@ -83,7 +84,7 @@ class ThemeTest(unittest.TestCase):
         self.assertEqual(custom["--text-on-accent-inverted"], "var(--background-primary)")
 
     def test_source_version_matches_manifest(self):
-        version = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))["version"]
+        version = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertRegex(version, r"^\d+\.\d+\.\d+$")
         self.assertIn(f"Readable Typography {version}.", STYLESHEET.splitlines()[0])
         self.assertIn(f"Source version {version}.", (ROOT / "README.md").read_text(encoding="utf-8"))

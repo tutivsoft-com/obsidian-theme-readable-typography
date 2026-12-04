@@ -25,3 +25,7 @@ With Python 3 and `tinycss2` installed, run `python -B -m unittest discover -s t
 See the [Windows UI verification and screenshots](docs/ui-qa/2026-11-24/README.md).
 
 See the [November 2026 design plan](PLAN.md). [MIT license](LICENSE).
+
+## Next source version
+
+Source version 3.6.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.6.2. This next version is not published.
