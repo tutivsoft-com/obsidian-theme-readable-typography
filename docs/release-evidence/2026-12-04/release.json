@@ -5,10 +5,58 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "a7ca17719c19efbd8fb63092b0ccfd9d64b01166def636a205b025ab429f6efe",
+    "manifest.json": "c3b2be1631219cc13a6ca5ef77ad806d46dd6c5949970d54da698597c2976479",
     "theme.css": "778fd50adba3b6355082c38531ddabe32cb5432f3de0167087ce2cd522621414"
   },
   "checked_at": "2026-12-04T17:26:37.412806+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "readable-typography",
+    "sha": "a35f5cfc385db222357963a2450dbf13969dc228",
+    "ref": "a35f5cfc385db222357963a2450dbf13969dc228",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:37:08.727Z",
+    "findings": []
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-readable-typography/releases/tag/3.6.2",
+  "public_tag": "3.6.2",
+  "public_candidate_commit": "a35f5cfc385db222357963a2450dbf13969dc228",
+  "github_published_at": "2026-12-04T17:40:49Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "c3b2be1631219cc13a6ca5ef77ad806d46dd6c5949970d54da698597c2976479",
+    "theme.css": "778fd50adba3b6355082c38531ddabe32cb5432f3de0167087ce2cd522621414"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:41:01.530756+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/readable-typography",
+    "version": "3.6.2",
+    "observed_at": "2026-12-04T17:54:19.996Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:22.218Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "readable-typography",
+    "version": "3.6.2",
+    "sha": "a35f5cfc385db222357963a2450dbf13969dc228",
+    "status": "Completed",
+    "currentVersion": "3.6.2",
+    "observedAt": "2026-12-04T17:48:02.670Z",
+    "findings": []
+  },
+  "finding_dispositions": {},
+  "community_url": "https://community.obsidian.md/account/themes/readable-typography",
+  "community_publication_confirmed": true
 }
