@@ -83,6 +83,23 @@ class ThemeTest(unittest.TestCase):
         self.assertEqual(custom["--interactive-accent"], "var(--text-accent)")
         self.assertEqual(custom["--text-on-accent-inverted"], "var(--background-primary)")
 
+    def test_published_theme_matches_install_instructions(self):
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        header = (ROOT / "theme.css").read_text(encoding="utf-8").splitlines()[0]
+        self.assertEqual(manifest["name"], "Readable Typography")
+        self.assertIn(f'{manifest["name"]} {manifest["version"]}.', header)
+        self.assertIn(f'Published version {manifest["version"]}.', readme)
+        self.assertIn(f'Requires Obsidian {manifest["minAppVersion"]} or later.', readme)
+        self.assertIn(f'.obsidian/themes/{manifest["name"]}/', readme)
+
+    def test_icon_contrast_in_both_modes(self):
+        for mode in ("light", "dark"):
+            colors = self.rules[f"body.theme-{mode}"]
+            for surface in ("--background-primary", "--background-secondary"):
+                with self.subTest(mode=mode, surface=surface):
+                    self.assertGreaterEqual(contrast(colors["--icon-color"], colors[surface]), 3)
+
     def test_source_version_matches_manifest(self):
         version = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))["version"]
         self.assertRegex(version, r"^\d+\.\d+\.\d+$")
